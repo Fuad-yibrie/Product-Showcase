@@ -1,0 +1,33 @@
+.product-list-container {
+    max-width:1400px;
+    margin: 0 auto;
+    padding: 20px;  
+}
+.product-list-title {
+    font-size: 28px;
+    margin-bottom: 30px;
+    color: #333;
+    text-align: center;
+}
+.product-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+.no-products-message {
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #f8f9fa;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 500px;
+}
+.no-products-message h3 {
+    color: #495057;
+    margin-bottom: 16px;
+}
+.no-products-message p {
+    color: #6c757d;
+    font-size: 16px;
+}
